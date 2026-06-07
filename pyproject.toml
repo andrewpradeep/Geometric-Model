@@ -1,0 +1,8 @@
+[project]
+name = "geometric-model"
+version = "0.1.0"
+description = "A Geometric model to identify shapes in canvas"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+]
