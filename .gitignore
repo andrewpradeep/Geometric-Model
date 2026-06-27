@@ -1,4 +1,24 @@
+# Python
 .venv/
 __pycache__/
 *.pyc
+*.pyo
 
+# OS / editor
+.DS_Store
+.cursor/
+
+# Node (accidental — not part of this repo)
+node_modules/
+package.json
+package-lock.json
+
+# Training / deploy artifacts (regenerated)
+final_trained_model/
+onnx_output/
+chrome_mobile_deployment/
+spatial_transformer/
+public/
+spatial_drawing_dataset_30k.csv
+training.log
+training.status

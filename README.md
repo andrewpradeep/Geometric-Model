@@ -60,6 +60,24 @@ Constraints
 
 we use a `Synthetic Data Generator Script` to generate data set with some randomness and I have added a inject_human_typos method to create mistakes in commands
 
+# Artifacts and deploy
 
+Training outputs (`final_trained_model/`, `onnx_output/`, `chrome_mobile_deployment/`, dataset CSV, logs) are **local-only** and gitignored. Regenerate with:
+
+```bash
+python3 src/main.py
+# or end-to-end:
+bash scripts/train_and_deploy_async.sh
+```
+
+Deploy quantized ONNX + tokenizer into WhiteBoard:
+
+```bash
+bash scripts/deploy_to_whiteboard.sh
+```
+
+That copies artifacts to `../WhiteBoard/public/models/geometric/`.
+
+Do **not** run `npm install` in this repo — the browser runtime lives in the WhiteBoard project.
 
 
